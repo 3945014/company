@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Company</title>
+    <script src="./utils.js" defer></script>
+    <script src="Employee.js" defer></script>
+    <script src="Company.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+<div>
+    <label>ID:
+        <input type="text" id="personId">
+    </label>
+    <label>First name:
+        <input type="text" id="firstName">
+    </label>
+    <label>Last name:
+        <input type="text" id="lastName">
+    </label>
+    <label>Birthdate:
+        <input type="date" id="birthdate">
+    </label>
+    <label>Salary
+        <input type="number" id="salary">
+    </label>
+    <button id="addPerson">Add Person</button>
+</div>
+<div>
+    <h1>Persons</h1>
+    <ol id="personsList">
+        <!-- Добавлять сотрудников с возможность удаление  -->
+    </ol>
+</div>
+<div id="stats">
+    <h2>Statistics</h2>
+    <!--
+    Актуализировать статистику при добавлении и удалении сотрудников
+     Min age
+     Max age
+     Average age
+     Total salary
+     Average salary
+     Total number of employees
+     -->
+</div>
+</body>
+</html>
